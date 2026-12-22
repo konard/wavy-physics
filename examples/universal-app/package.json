@@ -39,7 +39,7 @@
     "@vitejs/plugin-react": "^4.7.0",
     "electron": "^43.4.0",
     "electron-builder": "^26.15.3",
-    "vite": "^6.4.1"
+    "vite": "^6.4.6"
   },
   "build": {
     "appId": "io.github.konard.wavyphysics",
